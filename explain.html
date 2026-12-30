@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#10182e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="LLM Explained">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/tab.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<title>Generic Browser LLM Explanation Tool</title>
+</head>
+<body>
+<header class="g-head">
+  <a class="brand" href="index.html" data-i18n-aria="app.about"><img src="logo.svg" width="104" height="58" alt="Generic Browser LLM Explanation Tool"></a>
+  <button class="btn" type="button" data-install hidden data-i18n="install">Install</button>
+  <div class="lang" role="group" data-i18n-aria="aria.lang"><button type="button" data-lang="en">EN</button><button type="button" data-lang="de">DE</button></div>
+</header>
+<main>
+  <form class="panel prompt" id="form">
+    <label for="prompt" data-i18n="prompt.label">Your prompt</label>
+    <div class="ask"><input type="text" id="prompt" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="400"><button class="btn primary" data-i18n="prompt.run">Send</button></div>
+    <div class="tries"><span data-i18n="prompt.examples">Try</span><div class="chips" id="examples"></div></div>
+    <p class="note" id="note"></p>
+    <p class="problem" id="problem" role="alert" hidden></p>
+  </form>
+  <div class="track-wrap" id="track" hidden></div>
+  <div class="work" id="work" hidden>
+    <nav class="way" id="way" data-i18n-aria="aria.way"></nav>
+    <article class="step" id="step"></article>
+  </div>
+  <p class="loading" id="loading" role="status" data-i18n="loading">Loading the model…</p>
+</main>
+<div class="tip" id="tip" aria-hidden="true" hidden></div>
+<script type="module" src="src/app.js"></script>
+<script type="module" src="src/install.js"></script>
+</body>
+</html>

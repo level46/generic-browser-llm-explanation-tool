@@ -1,0 +1,10 @@
+{
+  "name": "generic-browser-llm-explanation-tool",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "start": "python3 serve.py",
+    "test": "node --test test/*.test.mjs"
+  }
+}
